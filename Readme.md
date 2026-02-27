@@ -2,6 +2,8 @@
 
 > *Because staring at raw SQL tables and trying to mentally map foreign keys is not a personality trait.*
 
+Live at : https://schema-visual.netlify.app/
+
 A full-stack web app that connects to your PostgreSQL (or SQL Server) database, draws you a beautiful ER diagram, lets you diff schemas across time, and even lets you modify your database structure — all from a clean UI. No more "wait, which table has the user_id again?"
 
 ---
