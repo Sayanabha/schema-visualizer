@@ -1,0 +1,9 @@
+[build]
+builder = "railpack"
+
+[deploy]
+startCommand = "dotnet SchemaVisualizer.API.dll"
+
+[[services]]
+name = "backend"
+rootDirectory = "backend/SchemaVisualizer.API"
