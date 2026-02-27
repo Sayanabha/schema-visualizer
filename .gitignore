@@ -1,0 +1,17 @@
+# .NET
+**/bin/
+**/obj/
+**/*.user
+**/appsettings.Development.json
+**/*.db
+**/*.db-shm
+**/*.db-wal
+
+# Node
+**/node_modules/
+**/.env.local
+**/.env
+
+# Misc
+.DS_Store
+Thumbs.db
